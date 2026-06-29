@@ -85,37 +85,19 @@ Project
 
 ### 🔗 CodePen
 
-👉 **https://codepen.io/YOUR_CODEPEN_LINK**
+👉 https://codepen.io/sarvaiya-rutik/pen/KwavLre
 
 ---
+## 📺 Video  
 
-## 💻 How to Run
+👉 https://drive.google.com/file/d/1dvqHLNRmTRpowxZ7ta9Wi35kP75aNBmY/view?usp=sharing
 
-1. Clone the repository
-
-```bash
-git clone https://github.com/yourusername/your-repository.git
-```
 
 2. Open the project folder
 
 3. Run **index.html** in your browser.
 
----
 
-## 📸 Preview
-
-> Add a screenshot here
-
-```
-assets/project-preview.png
-```
-
-or
-
-Drag & Drop your screenshot in GitHub README.
-
----
 
 ## 📚 Array Methods Covered
 
@@ -162,13 +144,7 @@ Feel free to fork the project and submit a Pull Request.
 
 **Rutik Sarvaiya**
 
-📧 Your Email
-
-🌐 GitHub: https://github.com/yourusername
-
-💻 CodePen: https://codepen.io/YOUR_CODEPEN_LINK
-
----
+--
 
 <div align="center">
 
